@@ -1,0 +1,6 @@
+Name=input("JULAHA")
+email=(input('23kq1a5429@pace.ac.in'))
+age=int(input("Enter your age:"))
+print(Name)
+print(age)
+print(email)
